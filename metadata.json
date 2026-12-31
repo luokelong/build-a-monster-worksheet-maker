@@ -1,0 +1,8 @@
+{
+  "name": "Build A Monster Worksheet Maker",
+  "description": "Customize monster parts, banner title, glue mat & print themes in an offline-ready 100% vector printable PDF maker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
