@@ -6,6 +6,10 @@
 
 Create charming, scissor-friendly cut-and-paste monster craft worksheets right in your browser—no layout software needed. **Build A Monster Worksheet Maker** lets you start with a classic Frankenstein cut-out sheet or mix and match monster hair, faces, arms, outfits, legs, and side pieces, optionally attach a **Page 2 Glue Mat & Story Sheet** with primary handwriting lines, switch between **US Letter** and **A4**, and export crisp 100% vector PDFs ready for home, classroom, and party printing.
 
+Visit [https://printreadytool.com/tools/build-a-monster-worksheet-maker](https://printreadytool.com/tools/build-a-monster-worksheet-maker) to try out online tool.
+
+![Build A Monster Worksheet Maker](https://static.printreadytool.com/tool-preview/1798708120120-sra7dp.png)
+
 ## Key Features
 
 - **100% Vector PDF Output** — Every monster piece, dashed scissor-cut guide, tilted banner, and handwriting line exports as pure scalable vector graphics for razor-sharp home inkjet and classroom laser prints.
@@ -20,12 +24,12 @@ Create charming, scissor-friendly cut-and-paste monster craft worksheets right i
 
 ### Print Themes
 
-| Theme                     | Tier | Visual Style                                                                               | Best For                                                            |
-| ------------------------- | ---- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
-| **Ink Saver (Coloring)**  | Free | Clean black-and-white coloring line art with hollow banner letters ready for crayons       | Everyday classroom copies, coloring stations, and low-ink printing  |
-| **Halloween Classic**     | Pro  | Bright monster green, royal purple banner & patched jacket, orange accents, and black bats | Ready-to-cut full-color Halloween crafts and party activity tables  |
-| **Pastel Playroom**       | Pro  | Cheerful mint monster skin, lavender jacket, sunny peach patches, and berry accents        | Year-round preschool craft centers, birthday parties, and binders   |
-| **Spooky Midnight**       | Pro  | Warm pumpkin-orange banner with slate-blue monster, forest-teal jacket, and ochre details  | Autumn bulletin boards, fall festivals, and storybook craft units   |
+| Theme                    | Tier | Visual Style                                                                               | Best For                                                           |
+| ------------------------ | ---- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| **Ink Saver (Coloring)** | Free | Clean black-and-white coloring line art with hollow banner letters ready for crayons       | Everyday classroom copies, coloring stations, and low-ink printing |
+| **Halloween Classic**    | Pro  | Bright monster green, royal purple banner & patched jacket, orange accents, and black bats | Ready-to-cut full-color Halloween crafts and party activity tables |
+| **Pastel Playroom**      | Pro  | Cheerful mint monster skin, lavender jacket, sunny peach patches, and berry accents        | Year-round preschool craft centers, birthday parties, and binders  |
+| **Spooky Midnight**      | Pro  | Warm pumpkin-orange banner with slate-blue monster, forest-teal jacket, and ochre details  | Autumn bulletin boards, fall festivals, and storybook craft units  |
 
 > All **Pro** themes can be previewed freely in real time before upgrading. Free-tier downloads using **Ink Saver (Coloring)** include a subtle centered `PrintReadyTool.com` footer line; Pro members and all Pro themes export completely watermark-free.
 
